@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codelineage"
+version = "0.1.0"
+description = "Phylogenetic analysis of code evolution using AST genomes and git history"
+readme = "SPEC.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "OpenCode" }
+]
+dependencies = [
+  "click>=8.1",
+  "GitPython>=3.1",
+  "matplotlib>=3.7",
+  "numpy>=1.24",
+  "rich>=13.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+codelineage = "codelineage.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

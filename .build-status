@@ -1,0 +1,9 @@
+{
+  "spec_file": "~/specs/08-codelineage-phylogenetic-code.md",
+  "started_at": "2026-04-13T16:00:00Z",
+  "current_step": 1,
+  "total_steps": 7,
+  "step_description": "Project scaffolding and dependency setup",
+  "completed_steps": [],
+  "last_updated": "2026-04-13T16:05:00Z"
+}

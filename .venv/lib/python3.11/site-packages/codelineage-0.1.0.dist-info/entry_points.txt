@@ -1,0 +1,2 @@
+[console_scripts]
+codelineage = codelineage.cli:main
