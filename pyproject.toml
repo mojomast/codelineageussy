@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "codelineage"
 version = "0.1.0"
 description = "Phylogenetic analysis of code evolution using AST genomes and git history"
-readme = "SPEC.md"
+readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
